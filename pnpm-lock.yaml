@@ -200,7 +200,7 @@ importers:
         version: 10.5.0
       safety-agent:
         specifier: ^0.1.7
-        version: 0.1.7(ws@8.22.0)
+        version: 0.1.7(debug@4.4.3)(ws@8.22.0)
       ws:
         specifier: ^8.18.3
         version: 8.22.0
@@ -3147,8 +3147,8 @@ packages:
   secure-json-parse@4.1.0:
     resolution: {integrity: sha512-l4KnYfEyqYJxDwlNVyRfO2E4NTHfMKAWdUuA8J0yve2Dz/E/PdBepY03RvyJpssIpRFwJoCD55wA+mEDs6ByWA==}
 
-  semver@6.3.1:
-    resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
+  semver@6.3.2:
+    resolution: {integrity: sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==}
     hasBin: true
 
   send@1.2.1:
@@ -3715,7 +3715,7 @@ snapshots:
       debug: 4.4.3
       gensync: 1.0.0-beta.2
       json5: 2.2.3
-      semver: 6.3.1
+      semver: 6.3.2
     transitivePeerDependencies:
       - supports-color
 
@@ -3733,7 +3733,7 @@ snapshots:
       '@babel/helper-validator-option': 7.29.7
       browserslist: 4.28.9
       lru-cache: 5.1.1
-      semver: 6.3.1
+      semver: 6.3.2
 
   '@babel/helper-globals@7.29.7': {}
 
@@ -3811,21 +3811,21 @@ snapshots:
 
   '@date-fns/tz@1.5.0': {}
 
-  '@daytonaio/api-client@0.138.0':
+  '@daytonaio/api-client@0.138.0(debug@4.4.3)':
     dependencies:
-      axios: 1.20.0
+      axios: 1.20.0(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@daytonaio/sdk@0.138.0(ws@8.22.0)':
+  '@daytonaio/sdk@0.138.0(debug@4.4.3)(ws@8.22.0)':
     dependencies:
       '@aws-sdk/client-s3': 3.1146.0
       '@aws-sdk/lib-storage': 3.1146.0(@aws-sdk/client-s3@3.1146.0)
-      '@daytonaio/api-client': 0.138.0
-      '@daytonaio/toolbox-api-client': 0.138.0
+      '@daytonaio/api-client': 0.138.0(debug@4.4.3)
+      '@daytonaio/toolbox-api-client': 0.138.0(debug@4.4.3)
       '@iarna/toml': 2.2.5
-      axios: 1.20.0
+      axios: 1.20.0(debug@4.4.3)
       busboy: 1.6.0
       dotenv: 17.4.2
       expand-tilde: 2.0.2
@@ -3840,9 +3840,9 @@ snapshots:
       - supports-color
       - ws
 
-  '@daytonaio/toolbox-api-client@0.138.0':
+  '@daytonaio/toolbox-api-client@0.138.0(debug@4.4.3)':
     dependencies:
-      axios: 1.20.0
+      axios: 1.20.0(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -5072,9 +5072,9 @@ snapshots:
 
   atomic-sleep@1.0.0: {}
 
-  axios@1.20.0:
+  axios@1.20.0(debug@4.4.3):
     dependencies:
-      follow-redirects: 1.16.1
+      follow-redirects: 1.16.1(debug@4.4.3)
       form-data: 4.0.6
       https-proxy-agent: 5.0.1
       proxy-from-env: 2.1.0
@@ -5487,7 +5487,9 @@ snapshots:
       locate-path: 8.0.0
       unicorn-magic: 0.3.0
 
-  follow-redirects@1.16.1: {}
+  follow-redirects@1.16.1(debug@4.4.3):
+    optionalDependencies:
+      debug: 4.4.3
 
   form-data@4.0.6:
     dependencies:
@@ -6161,9 +6163,9 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  safety-agent@0.1.7(ws@8.22.0):
+  safety-agent@0.1.7(debug@4.4.3)(ws@8.22.0):
     dependencies:
-      '@daytonaio/sdk': 0.138.0(ws@8.22.0)
+      '@daytonaio/sdk': 0.138.0(debug@4.4.3)(ws@8.22.0)
       ipaddr.js: 2.5.0
       undici: 6.29.0
       unpdf: 1.8.1
@@ -6177,7 +6179,7 @@ snapshots:
 
   secure-json-parse@4.1.0: {}
 
-  semver@6.3.1: {}
+  semver@6.3.2: {}
 
   send@1.2.1:
     dependencies:
